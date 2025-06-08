@@ -16,6 +16,8 @@ async function checkWeather(city) {
     document.querySelector(".city").innerText = data.name;
     document.querySelector(".temp").innerText =
       Math.round(data.main.temp) + "°C";
+    document.querySelector(".feels-like").innerText =
+      "Feels like: " + Math.round(data.main.feels_like) + "°C";
     document.querySelector(".humidity").innerText = data.main.humidity + "%";
     document.querySelector(".wind").innerText = data.wind.speed + " km/h";
     weatherDescription.innerText = data.weather[0].description;
@@ -40,3 +42,10 @@ searchBtn.addEventListener("click", () => {
   searchBox.value = "";
 });
 checkWeather("dhaka");
+
+searchBox.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    checkWeather(searchBox.value);
+    searchBox.value = "";
+  }
+});
