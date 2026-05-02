@@ -12,19 +12,16 @@ The core focuses on **DOM manipulation efficiency** and asynchronous logic to en
 ## 🚀 Key Technical Features
 *   **Asynchronous Fetch Architecture**: Leverages the Fetch API for real-time synchronization with OpenWeatherMap.
 *   **Dynamic DOM Injection**: High-performance UI updates using optimized JavaScript logic without virtual DOM overhead.
-*   **Neon Visual Logic**: Implementation of complex CSS stacked drop-shadows and neon-glow effects.
-*   **Responsive SVG Iconography**: Scalable vector graphics that maintain stroke-width precision across breakpoints.
 *   **Zero-Dependency Build**: Engineered purely with native web technologies for maximum browser compatibility and speed.
 
 ## 🛠️ The Tech Stack
 *   **Logic**: Vanilla JavaScript (ES6+ Modules).
 *   **Styling**: Modern CSS3 (Custom properties and Flexbox/Grid layout architecture).
 *   **Visuals**: SVG manipulation and dynamic CSS transitions.
-*   **Data**: RESTful API integration with robust error handling.
 
 ## ⚡ Installation & Precision Setup
 To initialize this environment locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone
+   git clone https://github.com/Rajbongshi-dev7/weather-app.git
