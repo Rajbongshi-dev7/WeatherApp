@@ -99,3 +99,32 @@ body {
   text-align: right;
   margin: 20px 3% -40px;
 }
+@media screen and (max-width: 576px) {
+  .search input {
+    padding: 8px 15px;
+    height: 45px;
+    margin-right: 10px;
+    width: 70%;
+  }
+  .search button {
+    height: 45px;
+    width: 45px;
+  }
+  .weather h1 {
+    font-size: 50px;
+  }
+  .details {
+    padding: 0 5px;
+  }
+  .humidity,
+  .wind {
+    font-size: 22px;
+  }
+  .col img {
+    width: 30px;
+    margin-right: 10px;
+  }
+  .weather-icon {
+    width: 140px;
+  }
+}
